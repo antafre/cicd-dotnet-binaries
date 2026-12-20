@@ -11,4 +11,8 @@ C#/.NET CLI CI/CD with self-contained binaries in GitHub Releases (задани�
 - [`.github/workflows/ci.yml`](./.github/workflows/ci.yml)
 
 ## Реальные запуски Actions
-- Actions: https://github.com/antafre/cicd-dotnet-binaries/actions
+- Успешный run (тег v1.0.0): https://github.com/antafre/cicd-dotnet-binaries/actions/runs/50593568320
+- Все runs: https://github.com/antafre/cicd-dotnet-binaries/actions
+
+## Release
+- v1.0.0: https://github.com/antafre/cicd-dotnet-binaries/releases/tag/v1.0.0
